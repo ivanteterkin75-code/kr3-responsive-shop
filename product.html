@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Toys Shop — магазин мягких игрушек: косатки, мишки, зайки и другие плюшевые друзья.">
+<title>Мягкая косатка — Toys Shop</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="header">
+<div class="container header__inner">
+<a class="header__logo" href="index.html" aria-label="Toys Shop — на главную">Toys<span>Shop</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav id="nav" class="nav" aria-label="Основная навигация"><ul class="nav__list"><li><a class="nav__link" href="index.html">Главная</a></li><li><a class="nav__link" href="catalog.html">Каталог</a></li><li><a class="nav__link" href="product.html" aria-current="page">Товар</a></li><li><a class="nav__link" href="order.html">Заявка</a></li><li><a class="nav__link" href="contacts.html">Контакты</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="main">
+
+<div class="container section">
+<nav class="crumbs" aria-label="Хлебные крошки"><a href="catalog.html">Каталог</a> / <span>Мягкая косатка</span></nav>
+<div class="product">
+<div class="product__gallery">
+<picture>
+<source media="(min-width: 1200px)" srcset="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13">
+<img class="product__image" src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="640" height="480" alt="Мягкая косатка, общий вид">
+</picture>
+<ul class="thumbs"><li><img src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="240" height="180" loading="lazy" alt="Мягкая косатка, ракурс 2"></li><li><img src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="240" height="180" loading="lazy" alt="Мягкая косатка, ракурс 3"></li><li><img src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="240" height="180" loading="lazy" alt="Мягкая косатка, ракурс 4"></li></ul>
+</div>
+<div class="product__info">
+<h1>Мягкая косатка</h1>
+<p class="product__price">1 890 ₽</p>
+<p>Большая плюшевая косатка с чёрно-белым окрасом и вышитыми глазками. Мягкая, приятная на ощупь, отлично подходит для сна и игр.</p>
+<p class="hero__actions"><a class="btn" href="order.html">Оставить заявку</a> <button class="btn btn--outline" type="button" data-open-modal="order-modal">Быстрый заказ</button></p>
+</div></div>
+<h2>Характеристики</h2>
+<div class="table-wrapper">
+<table class="product-table">
+<caption class="visually-hidden">Характеристики игрушки «Мягкая косатка»</caption>
+<thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+<tbody><tr><th scope="row">Материал</th><td>Плюш, полиэстер</td></tr><tr><th scope="row">Размер</th><td>40 см</td></tr><tr><th scope="row">Наполнитель</th><td>Гипоаллергенное волокно</td></tr><tr><th scope="row">Уход</th><td>Деликатная стирка при 30°C</td></tr><tr><th scope="row">Возраст</th><td>от 0 лет</td></tr></tbody>
+</table></div></div>
+</main>
+<footer class="footer">
+<div class="container footer__inner">
+<p>© 2026 Toys Shop. Учебный проект.</p>
+<p><a href="contacts.html">Контакты</a></p>
+</div>
+</footer>
+<dialog id="order-modal" class="modal" aria-labelledby="modal-title">
+<form method="dialog" class="modal__form">
+<h2 id="modal-title">Быстрый заказ</h2>
+<p>Товар: <strong>Мягкая косатка</strong></p>
+<div class="form__group"><label for="m-phone">Телефон</label><input id="m-phone" type="tel" autocomplete="tel" required></div>
+<div class="modal__actions"><button class="btn" value="ok">Отправить</button><button class="btn btn--outline" value="cancel" formnovalidate>Закрыть</button></div>
+</form></dialog>
+<script src="js/main.js"></script>
+</body>
+</html>

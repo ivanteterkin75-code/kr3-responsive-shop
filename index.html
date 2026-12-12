@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Toys Shop — магазин мягких игрушек: косатки, мишки, зайки и другие плюшевые друзья.">
+<title>Главная — Toys Shop</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="header">
+<div class="container header__inner">
+<a class="header__logo" href="index.html" aria-label="Toys Shop — на главную">Toys<span>Shop</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+<nav id="nav" class="nav" aria-label="Основная навигация"><ul class="nav__list"><li><a class="nav__link" href="index.html" aria-current="page">Главная</a></li><li><a class="nav__link" href="catalog.html">Каталог</a></li><li><a class="nav__link" href="product.html">Товар</a></li><li><a class="nav__link" href="order.html">Заявка</a></li><li><a class="nav__link" href="contacts.html">Контакты</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="main">
+
+<section class="hero">
+<div class="container hero__inner">
+<div class="hero__text">
+<p class="hero__eyebrow">Магазин мягких игрушек</p>
+<h1>Мягкие игрушки, которые хочется обнять</h1>
+<p>Косатки, мишки, зайки и единороги. Безопасный плюш, быстрая доставка и подарочная упаковка.</p>
+<p class="hero__actions"><a class="btn" href="catalog.html">Перейти в каталог</a> <a class="btn btn--outline" href="order.html">Оставить заявку</a></p>
+</div>
+<picture>
+<source media="(min-width: 1200px)" srcset="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13">
+<source media="(min-width: 768px)" srcset="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13">
+<img class="hero__image" src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="480" height="320" alt="Мягкие игрушки магазина Toys Shop">
+</picture>
+</div>
+</section>
+<section class="container section" aria-labelledby="pop">
+<h2 id="pop">Популярные товары</h2>
+<ul class="products-grid"><li class="card" data-category="sea">
+<a class="card__link" href="product.html"><img class="card__image" src="https://avatars.mds.yandex.net/i?id=27777196841b737ca3a678c867c2dcb4_l-5487382-images-thumbs&amp;n=13" width="640" height="480" loading="lazy" alt="Мягкая косатка"></a>
+<div class="card__body"><p class="card__category">Морские</p><h3 class="card__title">Мягкая косатка</h3><p class="card__price">1 890 ₽</p>
+<a class="btn btn--outline" href="product.html">Подробнее</a></div></li><li class="card" data-category="sea">
+<a class="card__link" href="product.html"><img class="card__image" src="https://avatars.mds.yandex.net/get-mpic/12306721/2a0000019acecaced99193e155603cd57129/orig" width="640" height="480" loading="lazy" alt="Осьминог"></a>
+<div class="card__body"><p class="card__category">Морские</p><h3 class="card__title">Осьминог</h3><p class="card__price">1 290 ₽</p>
+<a class="btn btn--outline" href="product.html">Подробнее</a></div></li><li class="card" data-category="sea">
+<a class="card__link" href="product.html"><img class="card__image" src="https://avatars.mds.yandex.net/get-mpic/20488668/pic91f6d03b2ca08b46268fac718f27ce46/orig" width="640" height="480" loading="lazy" alt="Дельфин"></a>
+<div class="card__body"><p class="card__category">Морские</p><h3 class="card__title">Дельфин</h3><p class="card__price">1 490 ₽</p>
+<a class="btn btn--outline" href="product.html">Подробнее</a></div></li><li class="card" data-category="forest">
+<a class="card__link" href="product.html"><img class="card__image" src="https://avatars.mds.yandex.net/get-mpic/17783564/2a0000019b3c4373631ea09d84caaaf0b99d/orig" width="640" height="480" loading="lazy" alt="Плюшевый мишка"></a>
+<div class="card__body"><p class="card__category">Лесные</p><h3 class="card__title">Плюшевый мишка</h3><p class="card__price">1 590 ₽</p>
+<a class="btn btn--outline" href="product.html">Подробнее</a></div></li></ul>
+</section>
+<section class="container section" aria-labelledby="why">
+<h2 id="why">Преимущества</h2>
+<ul class="features">
+<li class="feature"><h3>Безопасность</h3><p>Гипоаллергенный плюш и прочные швы.</p></li>
+<li class="feature"><h3>Доставка</h3><p>От 1 дня по городу и от 3 дней по стране.</p></li>
+<li class="feature"><h3>Возврат</h3><p>14 дней на возврат без объяснения причин.</p></li>
+<li class="feature"><h3>Поддержка</h3><p>Отвечаем ежедневно с 9:00 до 21:00.</p></li>
+</ul>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer__inner">
+<p>© 2026 Toys Shop. Учебный проект.</p>
+<p><a href="contacts.html">Контакты</a></p>
+</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
